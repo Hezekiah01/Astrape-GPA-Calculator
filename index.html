@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator - Covenant University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Astrape <span class="gold-accent">GPA Calculator</span></h1>
+            <p>Calculate your GPA with ease</p>
+            <img src="logodesign.png" alt="Astrape Logo" class="logo" width="80">
+        </div>
+
+        <div class="content">
+            <div class="info-section">
+                <h3>Grading Scale</h3>
+                <div class="grade-scale">
+                    <div class="grade-item">A = 5.0</div>
+                    <div class="grade-item">B = 4.0</div>
+                    <div class="grade-item">C = 3.0</div>
+                    <div class="grade-item">D = 2.0</div>
+                    <div class="grade-item">E = 1.0</div>
+                    <div class="grade-item">F = 0.0</div>
+                </div>
+            </div>
+
+            <div class="error" id="errorMessage"></div>
+
+            <div class="courses-section">
+                <h3 style="margin-bottom: 15px; color: #1a5f3a;">Your Courses</h3>
+                <div id="coursesContainer">
+                    <div class="no-courses-message" id="noCoursesMessage">
+                        No courses added yet. Click "Add Course" to get started!
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-secondary" onclick="addCourse()">+ Add Course</button>
+                <button class="btn btn-primary" onclick="calculateGPA()">Calculate GPA</button>
+                <button class="btn btn-danger" onclick="resetAll()">Reset All</button>
+            </div>
+
+            <div class="results hidden" id="results">
+                <h2>Your Results</h2>
+                <div class="result-grid">
+                    <div class="result-item">
+                        <label>Total Units</label>
+                        <div class="value" id="totalUnits">0</div>
+                    </div>
+                    <div class="result-item">
+                        <label>Total Grade Points</label>
+                        <div class="value" id="totalGradePoints">0.00</div>
+                    </div>
+                    <div class="result-item">
+                        <label>Your GPA</label>
+                        <div class="value" id="gpaValue">0.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 Astrape Digital - Hezekiah Honour | Built for Learners</p>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
